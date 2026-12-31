@@ -7,7 +7,12 @@
   },
   "main": "lib/index.js",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
@@ -19,13 +24,13 @@
   "author": "Seth Berrier",
   "license": "GPL-3.0-or-later",
   "dependencies": {
-    "serialport": "^10.4.0"
+    "serialport": "^13.0.0"
   },
   "devDependencies": {
-    "eslint": "^8.16.0",
-    "eslint-config-standard": "^17.0.0",
-    "eslint-plugin-import": "^2.26.0",
-    "eslint-plugin-n": "^15.2.1",
-    "eslint-plugin-promise": "^6.0.0"
+    "eslint": "^10.17.0",
+    "neostandard": "^0.14.2"
+  },
+  "allowScripts": {
+    "@serialport/bindings-cpp@13.0.0": true
   }
 }
