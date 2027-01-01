@@ -1,6 +1,6 @@
 {
   "name": "esper-photo-control",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A library for controlling the camera trigger boxes from ESPER Design (AKA Better Things LTD) via USB.",
   "repository": {
     "url": "https://github.com/UWStout/esper-photo-control.git"
